@@ -1,4 +1,4 @@
-# main.py
+# app.py
 # Python 3.10+ | discord.py 2.3+ | requests
 # requirements.txt: discord.py requests
 
